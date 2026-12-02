@@ -1,12 +1,14 @@
 {
- "asOf": "2026-11-30",
- "dataUpdated": "2026-12-01T11:59:35+00:00",
- "warnings": [],
+ "asOf": "2026-12-01",
+ "dataUpdated": "2026-12-02T10:47:54+00:00",
+ "warnings": [
+  "Treasury yields not refreshed: home.treasury.gov: HTTP Error 404: Not Found"
+ ],
  "sources": {
   "prices": {
    "ok": true,
    "source": "Tiingo",
-   "through": "2026-11-30"
+   "through": "2026-12-01"
   },
   "cpi": {
    "ok": true,
@@ -14,7 +16,8 @@
    "withKey": true
   },
   "treasury": {
-   "ok": true,
+   "ok": false,
+   "error": "home.treasury.gov: HTTP Error 404: Not Found",
    "through": "2026-11-30"
   },
   "vanguard": {
@@ -42,19 +45,21 @@
    "error": null
   }
  },
- "finalizedThisRun": [],
+ "finalizedThisRun": [
+  "2026-11"
+ ],
  "checks": {
   "month": "2026-11",
-  "previousThrough": "2026-11-27",
+  "previousThrough": "2026-11-30",
   "newThrough": "2026-11-30",
   "changePct": {
-   "BND": -0.014,
-   "VTI": 0.4521,
-   "VOO": 0.439,
-   "VXUS": 0.6799,
-   "NVDA": 1.0066,
-   "TIPS": 0.075,
-   "TBILL": 0.0359
+   "BND": 0.0,
+   "VTI": 0.0,
+   "VOO": 0.0,
+   "VXUS": 0.0,
+   "NVDA": 0.0,
+   "TIPS": 0.0,
+   "TBILL": 0.0
   }
  }
 }
