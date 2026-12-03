@@ -1,6 +1,6 @@
 {
- "asOf": "2026-12-02",
- "dataUpdated": "2026-12-03T15:02:19+00:00",
+ "asOf": "2026-12-03",
+ "dataUpdated": "2026-12-03T22:13:14+00:00",
  "warnings": [
   "Treasury yields not refreshed: home.treasury.gov: HTTP Error 404: Not Found",
   "T-bills this month use the last published 3-month yield (2026-11-30)"
@@ -9,7 +9,7 @@
   "prices": {
    "ok": true,
    "source": "Tiingo",
-   "through": "2026-12-02"
+   "through": "2026-12-03"
   },
   "cpi": {
    "ok": true,
@@ -49,16 +49,16 @@
  "finalizedThisRun": [],
  "checks": {
   "month": "2026-12",
-  "previousThrough": "2026-12-01",
-  "newThrough": "2026-12-02",
+  "previousThrough": "2026-12-02",
+  "newThrough": "2026-12-03",
   "changePct": {
-   "BND": -0.0422,
-   "VTI": 0.0249,
-   "VOO": -0.0238,
-   "VXUS": 0.3746,
-   "NVDA": -3.081,
+   "BND": 0.0,
+   "VTI": 0.0997,
+   "VOO": 0.0461,
+   "VXUS": 0.2872,
+   "NVDA": -0.7551,
    "TIPS": 0.0124,
-   "TBILL": 0.0119
+   "TBILL": 0.0118
   }
  }
 }
