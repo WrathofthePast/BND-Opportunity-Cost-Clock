@@ -1,10 +1,7 @@
 {
  "asOf": "2026-12-03",
- "dataUpdated": "2026-12-03T22:13:14+00:00",
- "warnings": [
-  "Treasury yields not refreshed: home.treasury.gov: HTTP Error 404: Not Found",
-  "T-bills this month use the last published 3-month yield (2026-11-30)"
- ],
+ "dataUpdated": "2026-12-04T11:37:16+00:00",
+ "warnings": [],
  "sources": {
   "prices": {
    "ok": true,
@@ -17,9 +14,8 @@
    "withKey": true
   },
   "treasury": {
-   "ok": false,
-   "error": "home.treasury.gov: HTTP Error 404: Not Found",
-   "through": "2026-11-30"
+   "ok": true,
+   "through": "2026-12-03"
   },
   "vanguard": {
    "ok": true,
@@ -49,16 +45,16 @@
  "finalizedThisRun": [],
  "checks": {
   "month": "2026-12",
-  "previousThrough": "2026-12-02",
+  "previousThrough": "2026-12-03",
   "newThrough": "2026-12-03",
   "changePct": {
    "BND": 0.0,
-   "VTI": 0.0997,
-   "VOO": 0.0461,
-   "VXUS": 0.2872,
-   "NVDA": -0.7551,
-   "TIPS": 0.0124,
-   "TBILL": 0.0118
+   "VTI": 0.0,
+   "VOO": 0.0,
+   "VXUS": 0.0,
+   "NVDA": 0.0,
+   "TIPS": -0.0874,
+   "TBILL": 0.0
   }
  }
 }
