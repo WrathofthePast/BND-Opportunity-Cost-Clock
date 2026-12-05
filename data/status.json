@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-03",
- "dataUpdated": "2026-12-04T11:37:16+00:00",
+ "asOf": "2026-12-04",
+ "dataUpdated": "2026-12-05T04:36:40+00:00",
  "warnings": [],
  "sources": {
   "prices": {
    "ok": true,
    "source": "Tiingo",
-   "through": "2026-12-03"
+   "through": "2026-12-04"
   },
   "cpi": {
    "ok": true,
@@ -46,15 +46,15 @@
  "checks": {
   "month": "2026-12",
   "previousThrough": "2026-12-03",
-  "newThrough": "2026-12-03",
+  "newThrough": "2026-12-04",
   "changePct": {
-   "BND": 0.0,
-   "VTI": 0.0,
-   "VOO": 0.0,
-   "VXUS": 0.0,
-   "NVDA": 0.0,
-   "TIPS": 0.0,
-   "TBILL": 0.0
+   "BND": 0.3796,
+   "VTI": -1.3764,
+   "VOO": -1.5026,
+   "VXUS": -0.9491,
+   "NVDA": -7.7216,
+   "TIPS": 0.0129,
+   "TBILL": 0.0119
   }
  }
 }
