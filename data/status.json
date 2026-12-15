@@ -1,12 +1,14 @@
 {
- "asOf": "2026-12-11",
- "dataUpdated": "2026-12-12T12:24:27+00:00",
- "warnings": [],
+ "asOf": "2026-12-14",
+ "dataUpdated": "2026-12-15T16:55:21+00:00",
+ "warnings": [
+  "Added Vanguard net assets for 2026-11: $167.3 billion"
+ ],
  "sources": {
   "prices": {
    "ok": true,
    "source": "Tiingo",
-   "through": "2026-12-11"
+   "through": "2026-12-14"
   },
   "cpi": {
    "ok": true,
@@ -15,7 +17,7 @@
   },
   "treasury": {
    "ok": true,
-   "through": "2026-12-11"
+   "through": "2026-12-14"
   },
   "vanguard": {
    "ok": true,
@@ -46,15 +48,15 @@
  "checks": {
   "month": "2026-12",
   "previousThrough": "2026-12-11",
-  "newThrough": "2026-12-11",
+  "newThrough": "2026-12-14",
   "changePct": {
-   "BND": 0.0,
-   "VTI": 0.0,
-   "VOO": 0.0,
-   "VXUS": 0.0,
-   "NVDA": 0.0,
-   "TIPS": 0.0,
-   "TBILL": 0.0
+   "BND": 0.2391,
+   "VTI": -1.0607,
+   "VOO": -1.1013,
+   "VXUS": -1.049,
+   "NVDA": -2.5673,
+   "TIPS": 0.0422,
+   "TBILL": 0.0359
   }
  }
 }
