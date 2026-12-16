@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-15",
- "dataUpdated": "2026-12-16T10:14:45+00:00",
+ "dataUpdated": "2026-12-16T21:00:26+00:00",
  "warnings": [],
  "sources": {
   "prices": {
@@ -15,7 +15,7 @@
   },
   "treasury": {
    "ok": true,
-   "through": "2026-12-15"
+   "through": "2026-12-16"
   },
   "vanguard": {
    "ok": true,
