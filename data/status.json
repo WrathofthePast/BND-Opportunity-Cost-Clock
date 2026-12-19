@@ -1,14 +1,12 @@
 {
- "asOf": "2026-12-17",
- "dataUpdated": "2026-12-18T02:35:40+00:00",
- "warnings": [
-  "Vanguard fund facts not fully refreshed (kept the last values with their dates)"
- ],
+ "asOf": "2026-12-18",
+ "dataUpdated": "2026-12-19T02:26:20+00:00",
+ "warnings": [],
  "sources": {
   "prices": {
    "ok": true,
    "source": "Tiingo",
-   "through": "2026-12-17"
+   "through": "2026-12-18"
   },
   "cpi": {
    "ok": true,
@@ -17,27 +15,46 @@
   },
   "treasury": {
    "ok": true,
-   "through": "2026-12-17"
+   "through": "2026-12-18"
   },
   "vanguard": {
-   "ok": false,
-   "fields": [],
-   "error": "characteristic: investor.vanguard.com: HTTP Error 403: Forbidden; price: investor.vanguard.com: HTTP Error 403: Forbidden; distribution: investor.vanguard.com: HTTP Error 403: Forbidden; expense: investor.vanguard.com: HTTP Error 403: Forbidden; VTI expense: investor.vanguard.com: HTTP Error 403: Fo"
+   "ok": true,
+   "fields": [
+    "avgCoupon",
+    "avgMaturity",
+    "bonds",
+    "duration",
+    "expenseRatio",
+    "fundTna",
+    "nav",
+    "navDate",
+    "peerExpenseRatio",
+    "portfolioDate",
+    "secYield",
+    "secYieldDate",
+    "tna",
+    "tnaDate",
+    "unrealizedDate",
+    "unrealizedPct",
+    "unrealizedPerShare",
+    "ytm"
+   ],
+   "error": null
   }
  },
  "finalizedThisRun": [],
  "checks": {
   "month": "2026-12",
   "previousThrough": "2026-12-17",
-  "newThrough": "2026-12-17",
+  "newThrough": "2026-12-18",
   "changePct": {
-   "BND": 0.0,
-   "VTI": 0.0,
-   "VOO": 0.0,
-   "VXUS": 0.0,
-   "NVDA": 0.0,
-   "TIPS": 0.0,
-   "TBILL": 0.0
+   "BND": 0.113,
+   "VTI": 1.4097,
+   "VOO": 1.449,
+   "VXUS": -0.1009,
+   "NVDA": 2.2653,
+   "TIPS": 0.0217,
+   "TBILL": 0.0121
   }
  }
 }
