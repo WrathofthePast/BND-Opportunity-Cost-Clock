@@ -1,6 +1,6 @@
 {
  "asOf": "2026-12-18",
- "dataUpdated": "2026-12-19T02:26:20+00:00",
+ "dataUpdated": "2026-12-19T16:59:43+00:00",
  "warnings": [],
  "sources": {
   "prices": {
@@ -45,16 +45,16 @@
  "finalizedThisRun": [],
  "checks": {
   "month": "2026-12",
-  "previousThrough": "2026-12-17",
+  "previousThrough": "2026-12-18",
   "newThrough": "2026-12-18",
   "changePct": {
-   "BND": 0.113,
-   "VTI": 1.4097,
-   "VOO": 1.449,
-   "VXUS": -0.1009,
-   "NVDA": 2.2653,
-   "TIPS": 0.0217,
-   "TBILL": 0.0121
+   "BND": 0.0,
+   "VTI": 0.0,
+   "VOO": 0.0,
+   "VXUS": 0.0,
+   "NVDA": 0.0,
+   "TIPS": 0.0,
+   "TBILL": 0.0
   }
  }
 }
