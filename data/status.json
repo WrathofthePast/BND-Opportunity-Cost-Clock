@@ -45,16 +45,16 @@
  "finalizedThisRun": [],
  "checks": {
   "month": "2026-12",
-  "previousThrough": "2026-12-29",
+  "previousThrough": "2026-12-30",
   "newThrough": "2026-12-30",
   "changePct": {
-   "BND": -0.0142,
-   "VTI": -0.9001,
-   "VOO": -0.8959,
-   "VXUS": -0.5094,
-   "NVDA": -2.2587,
-   "TIPS": 0.017,
-   "TBILL": 0.0123
+   "BND": 0.0,
+   "VTI": 0.0,
+   "VOO": 0.0,
+   "VXUS": 0.0,
+   "NVDA": 0.0,
+   "TIPS": 0.0,
+   "TBILL": 0.0
   }
  }
 }
