@@ -1,7 +1,9 @@
 {
  "asOf": "2026-12-31",
- "dataUpdated": "2027-01-01T03:54:35+00:00",
- "warnings": [],
+ "dataUpdated": "2027-01-01T19:48:05+00:00",
+ "warnings": [
+  "Treasury yields not refreshed: home.treasury.gov: HTTP Error 404: Not Found"
+ ],
  "sources": {
   "prices": {
    "ok": true,
@@ -14,7 +16,8 @@
    "withKey": true
   },
   "treasury": {
-   "ok": true,
+   "ok": false,
+   "error": "home.treasury.gov: HTTP Error 404: Not Found",
    "through": "2026-12-31"
   },
   "vanguard": {
@@ -45,16 +48,16 @@
  "finalizedThisRun": [],
  "checks": {
   "month": "2026-12",
-  "previousThrough": "2026-12-30",
+  "previousThrough": "2026-12-31",
   "newThrough": "2026-12-31",
   "changePct": {
-   "BND": -0.7762,
-   "VTI": -0.8696,
-   "VOO": -0.8721,
-   "VXUS": -0.3757,
-   "NVDA": -1.195,
-   "TIPS": -0.0285,
-   "TBILL": 0.0122
+   "BND": 0.0,
+   "VTI": 0.0,
+   "VOO": 0.0,
+   "VXUS": 0.0,
+   "NVDA": 0.0,
+   "TIPS": 0.0,
+   "TBILL": 0.0
   }
  }
 }
